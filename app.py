@@ -1,7 +1,7 @@
 import streamlit as st
 import pickle
 import numpy as np
-from src.recommendation import generate_recommendation
+from src.ml_system import generate_recommendation
 
 model = pickle.load(open("model.pkl", "rb"))
 
